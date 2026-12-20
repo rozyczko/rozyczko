@@ -1,1 +1,3 @@
-![GitHub Stats](https://ghstats.dev/api/card?username=rozyczko)
+![GitHub stats](./profile/stats.svg)
+![Top languages](./profile/top-langs.svg)
+
